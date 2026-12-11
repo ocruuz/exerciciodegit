@@ -1,0 +1,15 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+background-color: rgb(23, 23, 46);
+color: beige;
+}
+.card{
+display: flex;
+background-color: white;
+color: black;
+padding: 12px;
+}
